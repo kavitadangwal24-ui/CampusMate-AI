@@ -1,0 +1,372 @@
+
+.mentor-page {
+  min-height: 100vh;
+  background: #f8f6ff;
+  color: #211b35;
+}
+
+.mentor-header {
+  height: 75px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eee9fa;
+}
+
+.mentor-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 800;
+  color: #8b5cf6;
+}
+
+.mentor-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 17px;
+  border-radius: 10px;
+  background: #f0eaff;
+  color: #7541dc;
+  font-weight: 600;
+}
+
+.mentor-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.mentor-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.mentor-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #8b5cf6, #c4b5fd);
+  color: white;
+}
+
+.mentor-intro h1 {
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.mentor-intro p {
+  color: #817895;
+  line-height: 1.7;
+}
+
+.mentor-chat {
+  background: white;
+  border: 1px solid #eee9fa;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(76, 29, 149, 0.07);
+}
+
+.mentor-chat-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eee9fa;
+}
+
+.mentor-chat-heading div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7541dc;
+}
+
+.mentor-chat-heading h2 {
+  font-size: 17px;
+  color: #211b35;
+}
+
+.mentor-chat-heading span {
+  padding: 7px 12px;
+  background: #f0eaff;
+  color: #7541dc;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mentor-messages {
+  min-height: 390px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding: 28px;
+}
+
+.mentor-empty {
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.mentor-empty-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: #f0eaff;
+  color: #8b5cf6;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+.mentor-empty h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.mentor-empty > p {
+  max-width: 450px;
+  color: #8a829b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.mentor-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.mentor-suggestions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 14px;
+  border: 1px solid #e7ddff;
+  background: #faf8ff;
+  color: #7541dc;
+  border-radius: 10px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.mentor-suggestions button:hover {
+  background: #8b5cf6;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.mentor-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.message-avatar {
+  min-width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #f0eaff;
+  color: #7541dc;
+  border-radius: 12px;
+}
+
+.mentor-message p {
+  padding: 13px 16px;
+  border-radius: 5px 14px 14px 14px;
+  background: #f5f1ff;
+  line-height: 1.6;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.mentor-message.user {
+  flex-direction: row-reverse;
+}
+
+.mentor-message.user .message-avatar {
+  background: #8b5cf6;
+  color: white;
+}
+
+.mentor-message.user p {
+  background: #8b5cf6;
+  color: white;
+  border-radius: 14px 5px 14px 14px;
+}
+
+.mentor-input-area {
+  display: flex;
+  gap: 12px;
+  padding: 18px 22px;
+  border-top: 1px solid #eee9fa;
+}
+
+.mentor-input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 17px;
+  border: 1px solid #e5def3;
+  border-radius: 12px;
+  outline: none;
+  background: #faf9fd;
+}
+
+.mentor-input-area input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.mentor-input-area button {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 12px;
+  background: #8b5cf6;
+  color: white;
+  display: grid;
+  place-items: center;
+  transition: 0.3s;
+}
+
+.mentor-input-area button:hover:not(:disabled) {
+  background: #7541dc;
+}
+
+.mentor-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mentor-disclaimer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 13px;
+  color: #9a91aa;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .mentor-header {
+    padding: 0 16px;
+  }
+
+  .mentor-brand {
+    font-size: 17px;
+  }
+
+  .mentor-container {
+    padding: 30px 12px;
+  }
+
+  .mentor-chat-heading {
+    padding: 16px;
+  }
+
+  .mentor-messages {
+    padding: 18px 13px;
+  }
+
+  .mentor-input-area {
+    padding: 13px;
+  }
+
+  .mentor-suggestions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .mentor-suggestions button {
+    justify-content: center;
+  }
+}
+
+/* DARK MODE */
+.dark .mentor-page {
+  background: #0b0b12;
+  color: #f5f3ff;
+}
+
+.dark .mentor-header,
+.dark .mentor-chat {
+  background: #14121e;
+  border-color: #292338;
+}
+
+.dark .mentor-chat-heading {
+  border-color: #292338;
+}
+
+.dark .mentor-chat-heading h2,
+.dark .mentor-intro h1 {
+  color: #f5f3ff;
+}
+
+.dark .mentor-input-area {
+  border-color: #292338;
+}
+
+.dark .mentor-input-area input {
+  background: #1d1a2a;
+  color: white;
+  border-color: #39304c;
+}
+
+.dark .mentor-empty > p,
+.dark .mentor-intro p {
+  color: #aaa1bd;
+}
+
+/* AI RESPONSE LOADING */
+
+.mentor-loader {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 7px;
+  animation: mentor-spin 1s linear infinite;
+}
+
+@keyframes mentor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ERROR MESSAGE */
+
+.mentor-error {
+  margin: 0 22px 12px;
+  padding: 12px 15px;
+  background: #fff0f0;
+  color: #d93636;
+  border: 1px solid #ffd2d2;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+/* DARK MODE */
+
+.dark .mentor-error {
+  background: #321b24;
+  color: #ffaaaa;
+  border-color: #63303c;
+}
